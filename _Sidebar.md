@@ -2,4 +2,4 @@
     - [[Python]]:
         - [[Functions|Functions.py]]
 - [[Linux]]:
-    - [[ForkBomb|ForkBombLinux.py]]
+    - [[ForkBomb|ForkBombLinux]]
