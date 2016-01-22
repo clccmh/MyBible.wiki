@@ -1,0 +1,8 @@
+1. Click the Start button. In the search box, type services.msc, and then press Enter.  If you're prompted for an administrator password or confirmation, type the password or provide confirmation.
+2. In the Services dialog box, click the Standard tab at the bottom of main pane, right-click Wired AutoConfig, and then click Start.
+3. Open Network Connections by clicking the Start button, and then clicking Control Panel. In the search box, type adapter, and then, under Network and Sharing Center, click View network connections.
+4. Right-click the connection that you want to enable 802.1X authentication for, and then click Properties.  If you're prompted for an administrator password or confirmation, type the password or provide confirmation.
+5. Click the Authentication tab, and then select the Enable IEEE 802.1X authentication check box.
+6. In the Choose a network authentication method list, click the method you want to use.
+
+*To configure additional settings, click Settings*
