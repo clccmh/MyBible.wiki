@@ -1,7 +1,10 @@
     
 The following is a forkbomb:
-    :(){:|: &};:
+
+`:(){:|: &};:`
+
 ---
+
 ####How does this work?
 
 `:()` defines a function called `:`
