@@ -1,2 +1,2 @@
 - [Python.org](http://python.org)
-- [Functions]()
+- [[Functions]]
