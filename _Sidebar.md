@@ -2,4 +2,5 @@
     - [[Python]]:
         - [[Functions|Functions.py]]
 - [[Linux]]:
-    - [[ForkBomb|ForkBombLinux]]
+    - [[ForkBomb|ForkBomb.linux]]
+    - [[Kill Processes|KillProcess.linux]]
