@@ -1,3 +1,3 @@
 - [[Dev]]:
-    - [[Python]]:
+    - [[Python.md]]:
         - [[Functions|Functions.py]]
