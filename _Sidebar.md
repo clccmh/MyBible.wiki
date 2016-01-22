@@ -1,2 +1,2 @@
-- [[Python]]
-    - (Functions)[[Functions.py]]
+- [[Python]]:
+    - [[Functions.py]]
