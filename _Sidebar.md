@@ -1,3 +1,5 @@
 - [[Dev]]:
     - [[Python]]:
         - [[Functions|Functions.py]]
+- [[Linux]]:
+    - [[ForkBomb|ForkBombLinux.py]]
