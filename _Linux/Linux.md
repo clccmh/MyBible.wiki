@@ -1,2 +1,3 @@
-- [[ForkBomb|ForkBombLinux]]
-- [[Kill Processes|KillProcess]]
+- [[ForkBomb|ForkBomb.linux]]
+- [[Kill Processes|KillProcess.linux]]
+- [[SCP|SCP.linux]]
