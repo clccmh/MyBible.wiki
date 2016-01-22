@@ -1,0 +1,3 @@
+###All things development
+---
+- [[Python]]
